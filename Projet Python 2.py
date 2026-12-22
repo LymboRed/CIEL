@@ -66,7 +66,7 @@ def pass_generator():
         ]
     pw_range = random.randint(9, 30)
     for k in range(pw_range):
-        k = random.choice(random.choice(group))
+        k = random.choice(random.choice(group)) # random.choice 2 fois ici pour pouvoir aller chercher dans la sous liste
         password += k
     return password
     
